@@ -1,0 +1,62 @@
+
+import { Language } from './types';
+
+export const TRANSLATIONS: Record<string, any> = {
+  [Language.EN]: {
+    office: "Office Name",
+    user: "User Name",
+    id: "ID No",
+    baseSalary: "Base Salary",
+    otRate: "OT Rate",
+    bonus: "Attendance Bonus",
+    tiffin: "Tiffin Bill",
+    night: "Night Bill",
+    extraNight: "Extra Night Bill",
+    newMonth: "New Month",
+    addEmployee: "Add Employee",
+    openSheet: "Open Salary Sheet",
+    about: "About App",
+    totalOt: "Total OT Hours",
+    totalOtAmt: "Total OT Amount",
+    totalBill: "Total Tiffin/Night Bill",
+    grandTotal: "Grand Total Salary",
+    friday: "Weekly Holiday",
+    date: "Date",
+    day: "Day",
+    holiday: "Holi-day Name",
+    otHours: "OT Hours",
+    leaveTime: "Leave time",
+    otAmt: "OT Amount",
+    tiffinBillCol: "Tiffin/Night Tk",
+  },
+  [Language.BN]: {
+    office: "অফিসের নাম",
+    user: "ব্যবহারকারীর নাম",
+    id: "আইডি নম্বর",
+    baseSalary: "মূল বেতন",
+    otRate: "ওটি রেট",
+    bonus: "উপস্থিতি বোনাস",
+    tiffin: "টিফিন বিল",
+    night: "নাইট বিল",
+    extraNight: "অতিরিক্ত নাইট বিল",
+    newMonth: "নতুন মাস",
+    addEmployee: "কর্মচারী যোগ করুন",
+    openSheet: "স্যালারি শিট খুলুন",
+    about: "অ্যাপ সম্পর্কে",
+    totalOt: "মোট ওটি ঘণ্টা",
+    totalOtAmt: "মোট ওটি টাকা",
+    totalBill: "মোট টিফিন/নাইট বিল",
+    grandTotal: "মোট সর্বমোট বেতন",
+    friday: "সাপ্তাহিক ছুটি",
+    date: "তারিখ",
+    day: "দিন",
+    holiday: "ছুটির নাম",
+    otHours: "ওটি ঘণ্টা",
+    leaveTime: "আউটের সময়",
+    otAmt: "ওটি টাকা",
+    tiffinBillCol: "টিফিন/নাইট টাকা",
+  }
+};
+
+export const DAYS_EN = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
+export const DAYS_BN = ["রবিবার", "সোমবার", "মঙ্গলবার", "বুধবার", "বৃহস্পতিবার", "শুক্রবার", "শনিবার"];
